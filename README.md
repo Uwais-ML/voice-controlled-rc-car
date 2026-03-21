@@ -63,9 +63,14 @@ An AI-based robotic system that controls an RC car using **voice commands** and 
 - No hand → Car stops
 
 ---
-## 🔗 Hardware Code
-ESP32 code available here:
-https://github.com/choudharyowais473/esp32-rc-car-control
+## 🌐 IoT Integration
+
+The system supports HTTP-based communication, allowing the RC car to be controlled from external applications and mobile devices over WiFi.
+
+This makes the system:
+- Platform independent
+- Easily extendable
+- Compatible with existing controller apps
 
 ## 🤖 Autonomous Safety Layer
 
@@ -75,7 +80,11 @@ This ensures:
 - Collision prevention
 - Real-time environment awareness
 - Safer navigation
-- 
+
+## 🔗 Hardware Code
+ESP32 code available here:
+https://github.com/choudharyowais473/esp32-rc-car-control
+
 ## 📦 Installation
 
 ```bash
