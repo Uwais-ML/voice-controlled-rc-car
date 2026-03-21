@@ -63,7 +63,9 @@ An AI-based robotic system that controls an RC car using **voice commands** and 
 - No hand → Car stops
 
 ---
-
+## 🔗 Hardware Code
+ESP32 code available here:
+https://github.com/choudharyowais473/esp32-rc-car-control
 ## 📦 Installation
 
 ```bash
