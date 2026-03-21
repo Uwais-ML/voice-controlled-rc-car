@@ -11,9 +11,9 @@ An AI-based robotic system that controls an RC car using **voice commands** and 
 - 🔄 Dynamic Mode Switching (Voice ↔ Vision)
 - ⚡ Real-time communication with ESP32 via sockets
 - 🧠 Multi-modal AI system (Speech + Vision)
-- - 🌐 Web-based control support via HTTP parsing
+- 🌐 Web-based control support via HTTP parsing
 - 📱 Compatible with mobile controller apps (WiFi control)
-- - 📏 Obstacle detection using ultrasonic sensor
+- 📏 Obstacle detection using ultrasonic sensor
 - 🛑 Automatic stop when obstacle is too close
 
 ---
