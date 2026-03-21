@@ -66,6 +66,16 @@ An AI-based robotic system that controls an RC car using **voice commands** and 
 ## 🔗 Hardware Code
 ESP32 code available here:
 https://github.com/choudharyowais473/esp32-rc-car-control
+
+## 🤖 Autonomous Safety Layer
+
+In addition to manual control (voice/vision), the system includes a safety layer using an ultrasonic sensor.
+
+This ensures:
+- Collision prevention
+- Real-time environment awareness
+- Safer navigation
+- 
 ## 📦 Installation
 
 ```bash
